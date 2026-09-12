@@ -1,0 +1,11 @@
+=== apps/web/package.json trellis line ===
+  "name": "@trellis/web",
+    "trellis": "4.0.2",
+=== resolve path ===
+lrwxr-xr-x  1 trentbrew  staff  157 Sep  1 01:49 apps/web/node_modules/trellis -> ../../../node_modules/.pnpm/trellis@4.0.2_@types+node@20.19.39_better-sqlite3@12.6.2_react@19.2.5_vue@3.5.32_typescript@5.9.3__zod@4.2.1/node_modules/trellis
+/Users/trentbrew/TURTLE/Projects/TRELLIS/client/trellis-client/node_modules/.pnpm/trellis@4.0.2_@types+node@20.19.39_better-sqlite3@12.6.2_react@19.2.5_vue@3.5.32_typescript@5.9.3__zod@4.2.1/node_modules/trellis
+=== package version ===
+4.0.2
+=== bin/trellis.mjs ===
+-rwxr-xr-x  1 trentbrew  staff  126 Aug 30 03:41 apps/web/node_modules/trellis/bin/trellis.mjs
+bin exists: YES

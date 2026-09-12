@@ -1,0 +1,171 @@
+pnpm is /Users/trentbrew/.nvm/versions/node/v24.13.1/bin/pnpm
+10.8.0
+Scope: all 9 workspace projects
+(node:37466) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 40, reused 39, downloaded 0, added 0
+Progress: resolved 72, reused 71, downloaded 0, added 0
+Progress: resolved 148, reused 147, downloaded 0, added 0
+apps/web                                 |  WARN  deprecated lucide-vue-next@0.562.0
+Progress: resolved 162, reused 161, downloaded 0, added 0
+Progress: resolved 172, reused 171, downloaded 0, added 0
+Progress: resolved 235, reused 235, downloaded 0, added 0
+Progress: resolved 331, reused 330, downloaded 0, added 0
+Progress: resolved 405, reused 404, downloaded 0, added 0
+Progress: resolved 529, reused 518, downloaded 0, added 0
+Progress: resolved 606, reused 588, downloaded 0, added 0
+Progress: resolved 729, reused 692, downloaded 0, added 0
+Progress: resolved 791, reused 747, downloaded 0, added 0
+Progress: resolved 900, reused 849, downloaded 0, added 0
+Progress: resolved 998, reused 942, downloaded 0, added 0
+Progress: resolved 1128, reused 1057, downloaded 0, added 0
+Progress: resolved 1274, reused 1209, downloaded 0, added 0
+Progress: resolved 1431, reused 1366, downloaded 0, added 0
+Progress: resolved 1585, reused 1517, downloaded 0, added 0
+Progress: resolved 1637, reused 1566, downloaded 0, added 0
+Progress: resolved 1763, reused 1686, downloaded 0, added 0
+Progress: resolved 1834, reused 1743, downloaded 0, added 0
+Progress: resolved 1904, reused 1749, downloaded 0, added 0
+Progress: resolved 1924, reused 1750, downloaded 0, added 0
+Progress: resolved 1944, reused 1752, downloaded 0, added 0
+Progress: resolved 1993, reused 1767, downloaded 4, added 0
+Progress: resolved 1993, reused 1767, downloaded 6, added 0
+Progress: resolved 1994, reused 1767, downloaded 6, added 0
+Progress: resolved 2024, reused 1778, downloaded 6, added 0
+Progress: resolved 2038, reused 1791, downloaded 6, added 0
+Progress: resolved 2061, reused 1797, downloaded 6, added 0
+Progress: resolved 2076, reused 1807, downloaded 6, added 0
+Progress: resolved 2095, reused 1825, downloaded 6, added 0
+Progress: resolved 2107, reused 1838, downloaded 6, added 0
+Progress: resolved 2113, reused 1843, downloaded 6, added 0
+Progress: resolved 2114, reused 1843, downloaded 6, added 0
+Progress: resolved 2116, reused 1843, downloaded 6, added 0
+Progress: resolved 2117, reused 1843, downloaded 6, added 0
+Progress: resolved 2119, reused 1843, downloaded 6, added 0
+Progress: resolved 2120, reused 1843, downloaded 6, added 0
+Progress: resolved 2121, reused 1843, downloaded 6, added 0
+Progress: resolved 2123, reused 1844, downloaded 6, added 0
+Progress: resolved 2124, reused 1844, downloaded 6, added 0
+Progress: resolved 2127, reused 1847, downloaded 6, added 0
+Progress: resolved 2129, reused 1849, downloaded 6, added 0
+Progress: resolved 2130, reused 1849, downloaded 6, added 0
+Progress: resolved 2130, reused 1850, downloaded 6, added 0
+ WARN  9 deprecated subdependencies found: @types/parse-path@7.1.0, @ungap/structured-clone@1.3.0, boolean@3.2.0, git-raw-commits@4.0.0, glob@10.5.0, node-domexception@1.0.0, prebuild-install@7.1.3, unplugin-vue-router@0.15.0, uuid@10.0.0
+Packages: +7
++++++++
+Progress: resolved 2130, reused 1850, downloaded 6, added 1
+Progress: resolved 2130, reused 1850, downloaded 6, added 6
+Progress: resolved 2130, reused 1850, downloaded 6, added 7, done
+. prepare$ husky
+. prepare: Done
+apps/web preinstall$ node -e "const ua=process.env.npm_config_user_agent||''; if(!ua.includes('pnpm')){console.error('This repo uses pnpm. Run: corepack enable && pnpm install'); process.exit(1)}"
+apps/web preinstall: Done
+apps/web postinstall$ nuxt prepare
+apps/web postinstall: ℹ Using zod with vee-validate
+apps/web postinstall: [nuxt] ℹ Compiled content/types.d.ts in 598.01ms
+apps/web postinstall: [nuxt] ℹ Compiled types/runtime-config.d.ts in 601ms
+apps/web postinstall: [nuxt] ℹ Compiled types/imports.d.ts in 571.82ms
+apps/web postinstall: [nuxt] ℹ Compiled mdc-highlighter.mjs in 670ms
+apps/web postinstall: [nuxt] ℹ Compiled router.options.mjs in 873.83ms
+apps/web postinstall: ℹ Nuxt Icon client bundle consist of 321 icons with 94.48KB(uncompressed) in size
+apps/web postinstall: [nuxt] ℹ Compiled nuxt-icon-client-bundle.mjs in 3494.42ms
+apps/web postinstall: [nuxt] ℹ Compiled plugins.client.mjs in 602.72ms
+apps/web postinstall: [nuxt] ℹ Compiled types/plugins.d.ts in 616.9ms
+apps/web postinstall: │
+apps/web postinstall: ◆  Types generated in .nuxt.
+apps/web postinstall: Done
+ WARN  Issues with peer dependencies found
+.
+└─┬ @tailwindcss/typography 0.5.19
+  └── ✕ missing peer tailwindcss@">=3.0.0 || insiders || >=4.0.0-alpha.20 || >=4.0.0-beta.1"
+Peer dependencies that should be installed:
+  tailwindcss@">=3.0.0 || insiders || >=4.0.0-alpha.20 || >=4.0.0-beta.1"
+
+apps/web
+├─┬ @tiptap/extensions 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/react 3.20.1
+│ ├── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+│ ├─┬ @tiptap/extension-bubble-menu 3.22.3
+│ │ ├── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ │ └── ✕ unmet peer @tiptap/pm@^3.22.3: found 3.20.1
+│ └─┬ @tiptap/extension-floating-menu 3.22.3
+│   ├── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│   └── ✕ unmet peer @tiptap/pm@^3.22.3: found 3.20.1
+├─┬ @tiptap/extension-code-block 3.22.3
+│ ├── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ └── ✕ unmet peer @tiptap/pm@^3.22.3: found 3.20.1
+├─┬ @tiptap/starter-kit 3.14.0
+│ ├─┬ @tiptap/extension-horizontal-rule 3.20.1
+│ │ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+│ ├─┬ @tiptap/extension-blockquote 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-bold 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-italic 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-code 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-heading 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-document 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-link 3.22.3
+│ │ ├── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ │ └── ✕ unmet peer @tiptap/pm@^3.22.3: found 3.20.1
+│ ├─┬ @tiptap/extension-hard-break 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-paragraph 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-strike 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-text 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-underline 3.22.3
+│ │ └── ✕ unmet peer @tiptap/core@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-bullet-list 3.22.3
+│ │ └── ✕ unmet peer @tiptap/extension-list@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-ordered-list 3.22.3
+│ │ └── ✕ unmet peer @tiptap/extension-list@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-list-keymap 3.22.3
+│ │ └── ✕ unmet peer @tiptap/extension-list@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-list-item 3.22.3
+│ │ └── ✕ unmet peer @tiptap/extension-list@^3.22.3: found 3.19.0
+│ ├─┬ @tiptap/extension-gapcursor 3.22.3
+│ │ └── ✕ unmet peer @tiptap/extensions@^3.22.3: found 3.20.1
+│ └─┬ @tiptap/extension-dropcursor 3.22.3
+│   └── ✕ unmet peer @tiptap/extensions@^3.22.3: found 3.20.1
+├─┬ @tiptap/extension-collaboration-caret 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-emoji 3.20.1
+│ ├── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+│ └── ✕ unmet peer @tiptap/suggestion@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-subscript 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-superscript 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-table-of-contents 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-text-align 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-typography 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ @tiptap/extension-unique-id 3.20.1
+│ └── ✕ unmet peer @tiptap/core@^3.20.1: found 3.19.0
+├─┬ nuxt 4.1.2
+│ └─┬ @nuxt/cli 3.34.0
+│   └── ✕ unmet peer @nuxt/schema@^4.3.1: found 4.1.2
+├─┬ trellis 4.0.2
+│ ├── ✕ unmet peer better-sqlite3@^11.0.0: found 12.6.2
+│ └── ✕ unmet peer zod@^3.23.0: found 4.2.1
+├─┬ @vee-validate/zod 4.15.1
+│ └── ✕ unmet peer zod@^3.24.0: found 4.2.1
+├─┬ openai 4.104.0
+│ └── ✕ unmet peer zod@^3.23.8: found 4.2.1
+├─┬ @tiptap/extension-drag-handle-react 3.20.1
+│ └── ✕ unmet peer @tiptap/extension-drag-handle@^3.20.1: found 3.19.0
+└─┬ @tiptap/extension-drag-handle-vue-3 3.19.0
+  └── ✕ unmet peer @tiptap/vue-3@^3.19.0: found 3.14.0
+
+Done in 2m 30.4s using pnpm v10.8.0
