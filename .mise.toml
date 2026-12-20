@@ -1,0 +1,4 @@
+# Omarchy sets global `node = "latest"` (currently v26). better-sqlite3 has no
+# prebuilt binary for Node 26 on linux/arm64; dev and hub expect an LTS runtime.
+[tools]
+node = "24.22.3"

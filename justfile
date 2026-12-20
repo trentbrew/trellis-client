@@ -17,6 +17,14 @@ setup:
 # Install all dependencies
 install:
     pnpm install
+    @just native-deps
+
+# Rebuild better-sqlite3 for the pinned Node runtime (after install or Node upgrades)
+native-deps:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    export PATH="$(mise where node@24)/bin:$PATH"
+    pnpm rebuild better-sqlite3
 
 # Start Trellis web app dev server (sidecar + Nuxt concurrently; see apps/web/justfile)
 dev:
@@ -95,6 +103,16 @@ nix-shell:
 # Auto-commit changes every minute (useful for backup)
 auto-commit interval="60":
     ./.scripts/auto-commit.sh {{interval}}
+
+# ── Machine graph (read-only trial, see apps/web/hub/README.md) ──────────
+
+# Build and start the read-only machine-graph UI at http://127.0.0.1:1415
+hub: hub-build
+    cd apps/web && mise exec node@24 -- node hub/start.mjs
+
+# Build the read-only machine-graph UI without starting it
+hub-build:
+    cd apps/web && mise exec node@24 -- node node_modules/nuxt/bin/nuxt.mjs build hub
 
 # ── Trellis CLI ──────────────────────────────────────────────────────────
 

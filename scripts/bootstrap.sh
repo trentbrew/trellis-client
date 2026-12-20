@@ -64,5 +64,14 @@ fi
 say "Installing workspace dependencies (pnpm install)..."
 pnpm install
 
+if command -v mise >/dev/null 2>&1; then
+  say "Rebuilding better-sqlite3 for pinned Node (repo .mise.toml)..."
+  mise trust -y 2>/dev/null || true
+  mise exec -- pnpm rebuild better-sqlite3
+elif ! node -e "require('better-sqlite3')"; then
+  warn "better-sqlite3 failed to load — install mise and re-run ./scripts/bootstrap.sh,"
+  warn "or use Node 24 LTS and: pnpm rebuild better-sqlite3"
+fi
+
 say "Setup complete."
 say "Next: just dev  # → http://localhost:1414"

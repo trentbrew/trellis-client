@@ -1,0 +1,15 @@
+[mcp_servers.agent-browser]
+command = "agent-browser"
+args = [
+    "mcp",
+    "--tools",
+    "core,tabs,debug",
+]
+
+[mcp_servers.trellis]
+command = "node"
+args = ["packages/trellis-mcp/bin/serve.mjs"]
+
+[mcp_servers.trellis.env]
+TRELLIS_PORT = "1414"
+TRELLIS_AGENT_ID = "claude"

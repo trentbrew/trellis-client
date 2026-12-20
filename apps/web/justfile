@@ -8,10 +8,24 @@ port := `printf "%s" "${TRELLIS_PORT:-1414}"`
 # Option B sidecar port
 sidecar-port := "8230"
 
+# Nuxt embeds better-sqlite3; Omarchy global `node = latest` is often v26+ with no
+# matching native prebuild on linux/arm64. Same pin as `just hub` at repo root.
+node-mise := "node@24"
+
 # Kill stale dev/sidecar ports (fast — preserves .nuxt for quicker restarts)
 clear:
-    -lsof -ti:{{port}} | xargs kill -9 2>/dev/null || true
-    -lsof -ti:{{sidecar-port}} | xargs kill -9 2>/dev/null || true
+    #!/usr/bin/env bash
+    set -euo pipefail
+    kill_port() {
+      local p="$1"
+      if command -v lsof >/dev/null 2>&1; then
+        lsof -ti:"$p" | xargs -r kill -9 2>/dev/null || true
+      elif command -v fuser >/dev/null 2>&1; then
+        fuser -k "${p}/tcp" 2>/dev/null || true
+      fi
+    }
+    kill_port "{{port}}"
+    kill_port "{{sidecar-port}}"
 
 # Full Nuxt cache wipe — use before build/validate or when dev artifacts are corrupt
 clear-nuxt:
@@ -30,8 +44,11 @@ sidecar-serve:
 
 # Run Nuxt dev only (Option A — embedded kernel, no sidecar)
 run-kernel:
-    @just clear
-    @echo "🚀 Starting Trellis dev server on port {{port}} (kernel only)..."
+    #!/usr/bin/env bash
+    set -euo pipefail
+    export PATH="$(mise where {{node-mise}})/bin:$PATH"
+    just clear
+    echo "🚀 Starting Trellis dev server on port {{port}} (kernel only)..."
     TRELLIS_SIDECAR=0 pnpm dev
 
 # Run sidecar + Nuxt concurrently (Option B — default for `just run`)
@@ -63,7 +80,8 @@ run:
     else
       echo "ℹ️  TRELLIS_SIDECAR=0 — kernel only (use \`just run-kernel\` explicitly)"
     fi
-    echo "🚀 Starting Trellis dev server on port {{port}}..."
+    export PATH="$(mise where {{node-mise}})/bin:$PATH"
+    echo "🚀 Starting Trellis dev server on port {{port}} (node $(node -v))..."
     pnpm dev
 
 # Validate deployment (lint, tests, route validation, build)
